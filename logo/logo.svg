@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1D212A"/>
+      <stop offset="1" stop-color="#0C0E12"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FDE68A"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#86EFAC"/>
+      <stop offset="1" stop-color="#22C55E"/>
+    </linearGradient>
+    <path id="leaflet" d="M0,0 C-58,-70 -46,-170 0,-240 C46,-170 58,-70 0,0 Z"/>
+  </defs>
+
+  <!-- badge -->
+  <rect x="32" y="32" width="960" height="960" rx="216" fill="url(#bg)"/>
+  <rect x="32" y="32" width="960" height="960" rx="216" fill="none" stroke="#2C313C" stroke-width="6"/>
+
+  <!-- outer ring: the hour (tax). Track then a full gold sweep with a gap at the top. -->
+  <circle cx="512" cy="512" r="372" fill="none" stroke="#262B35" stroke-width="72"/>
+  <circle cx="512" cy="512" r="372" fill="none" stroke="url(#gold)" stroke-width="72" stroke-linecap="round"
+          stroke-dasharray="2010 2337" transform="rotate(-90 512 512)"/>
+
+  <!-- inner ring: the half hour (weed). Half sweep. -->
+  <circle cx="512" cy="512" r="268" fill="none" stroke="#262B35" stroke-width="72"/>
+  <circle cx="512" cy="512" r="268" fill="none" stroke="url(#green)" stroke-width="72" stroke-linecap="round"
+          stroke-dasharray="842 1684" transform="rotate(-90 512 512)"/>
+
+  <!-- leaf -->
+  <g transform="translate(512 600)" fill="url(#green)">
+    <use href="#leaflet" transform="scale(0.98)"/>
+    <use href="#leaflet" transform="rotate(-40) scale(0.84)"/>
+    <use href="#leaflet" transform="rotate(40) scale(0.84)"/>
+    <use href="#leaflet" transform="rotate(-80) scale(0.62)"/>
+    <use href="#leaflet" transform="rotate(80) scale(0.62)"/>
+    <use href="#leaflet" transform="rotate(-118) scale(0.34)"/>
+    <use href="#leaflet" transform="rotate(118) scale(0.34)"/>
+    <rect x="-9" y="-6" width="18" height="74" rx="9"/>
+  </g>
+</svg>

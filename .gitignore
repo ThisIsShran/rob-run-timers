@@ -1,0 +1,19 @@
+# Build output
+dist/
+*.exe
+*.pdb
+*.zip
+
+# Settings and saved timer state the app writes next to the exe
+RobRunTimers.ini
+RobRunTimers.state
+rrt_write_test.tmp
+
+# Editor and OS clutter
+.vs/
+.vscode/
+bin/
+obj/
+*.log
+Thumbs.db
+desktop.ini

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- simplified mark for 16 to 24 px tray sizes: two bold rings and a dot -->
+  <rect x="16" y="16" width="992" height="992" rx="224" fill="#12151B"/>
+  <circle cx="512" cy="512" r="368" fill="none" stroke="#2A2F3A" stroke-width="128"/>
+  <circle cx="512" cy="512" r="368" fill="none" stroke="#FBBF24" stroke-width="128"
+          stroke-dasharray="1960 2312" transform="rotate(-90 512 512)"/>
+  <circle cx="512" cy="512" r="176" fill="#4ADE80"/>
+</svg>
